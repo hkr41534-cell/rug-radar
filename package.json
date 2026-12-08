@@ -1,0 +1,9 @@
+{
+  "name": "rug-radar",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Every new Solana pool, checked against the four things that get people rekt — mint authority, freeze authority, holder concentration, liquidity.",
+  "scripts": { "scan": "node radar.mjs" },
+  "engines": { "node": ">=20" }
+}
